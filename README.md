@@ -1,12 +1,8 @@
 # Hi, I'm Jay Karavadra 👋
 
-Backend Engineer with **4+ years of experience** building scalable, high-traffic backend systems and APIs.
+Software Developer with **4.5+ years of experience** in backend and full-stack development, with strong expertise in backend.
 
-> 🚀 Currently learning and actively building in **AI Engineering** — specializing in LLM backends, RAG (Retrieval-Augmented Generation), vector databases, and semantic search.
-
-I specialize in **Node.js, TypeScript, Fastify, GraphQL, MongoDB, Redis, microservices, and real-time applications**.
-
-I have experience designing backend architecture, building REST and GraphQL APIs, implementing WebSocket-based real-time systems, integrating payment platforms, and deploying applications in AWS and containerized environments.
+I design and build scalable REST, GraphQL and real-time systems in **Node.js and TypeScript**, and deliver full-stack features with **React**. I have production experience in multi-tenant SaaS, marketplace payments, microservices, and AI voice and RAG systems.
 
 ### 📂 Projects
 
@@ -15,15 +11,13 @@ I have experience designing backend architecture, building REST and GraphQL APIs
 
 ### 🛠️ What I work with
 
-- **AI & Vector Search (Actively Learning & Building):** RAG architectures, Vector Embeddings, Qdrant, Semantic Search, Prompt Engineering, Gemini / OpenAI APIs
-- **Backend:** Node.js, TypeScript, Express.js, Fastify
-- **Frontend:** React.js, Redux
-- **APIs:** REST, GraphQL, Apollo Federation, gRPC
-- **Databases & Cache:** MongoDB, MySQL, Redis, Qdrant
-- **Real-time:** Socket.IO, WebSockets, Redis Pub/Sub
-- **Cloud & DevOps:** AWS, Docker, Kubernetes
-- **Background Jobs:** Bull, BullMQ
-- **Payments:** Stripe Connect, GoCardless
+- **Languages & Runtime:** JavaScript, TypeScript, SQL, Node.js
+- **Backend & APIs:** Fastify, Express.js, REST, GraphQL, Apollo Federation, gRPC, WebSockets, Socket.IO, Microservices
+- **Databases & Messaging:** MongoDB, PostgreSQL, Drizzle ORM, pgvector, MySQL, Redis, BullMQ
+- **AI & LLM:** RAG, Embeddings, Vector Search, AI Agents, Tool Calling, MCP, Gemini Live API, OpenAI API
+- **Cloud & DevOps:** AWS (EC2, S3, Lambda, API Gateway), Docker, Git; exposure to Kubernetes
+- **Frontend:** React.js, Redux, Tailwind CSS
+- **Integrations:** Stripe Connect, GoCardless
 
 ### 🏆 Certifications
 
@@ -32,4 +26,4 @@ I have experience designing backend architecture, building REST and GraphQL APIs
 - 🔷 [Apollo Graph Developer – Associate](https://www.apollographql.com/tutorials/certifications/c6fabf4b-2a3c-4ce0-806c-11b7e9ca1778)
 
 📍 Ahmedabad, India  
-💼 Backend-focused engineer with full-stack capabilities, open to Backend, MERN Stack, Full-Stack, and AI Backend Developer opportunities.
+💼 Open to Backend, MERN, Full-Stack and AI Backend roles.
