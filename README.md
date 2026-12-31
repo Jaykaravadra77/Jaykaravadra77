@@ -8,6 +8,11 @@ I specialize in **Node.js, TypeScript, Fastify, GraphQL, MongoDB, Redis, microse
 
 I have experience designing backend architecture, building REST and GraphQL APIs, implementing WebSocket-based real-time systems, integrating payment platforms, and deploying applications in AWS and containerized environments.
 
+### 📂 Projects
+
+- **[MCP Orders Server](https://github.com/Jaykaravadra77/mcp-orders-server):** lets an AI assistant read and update restaurant orders. Claude Code asks the user before every change. Node.js, MCP TypeScript SDK, Zod, 9 end-to-end tests.
+- **[RAG API](https://github.com/Jaykaravadra77/phase2-qdrant-rag):** answers questions from your own documents and shows its sources. TypeScript, Fastify, Qdrant, Gemini.
+
 ### 🛠️ What I work with
 
 - **AI & Vector Search (Actively Learning & Building):** RAG architectures, Vector Embeddings, Qdrant, Semantic Search, Prompt Engineering, Gemini / OpenAI APIs
