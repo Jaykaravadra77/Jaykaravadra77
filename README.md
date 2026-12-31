@@ -11,7 +11,7 @@ I have experience designing backend architecture, building REST and GraphQL APIs
 ### 📂 Projects
 
 - **[MCP Orders Server](https://github.com/Jaykaravadra77/mcp-orders-server):** lets an AI assistant read and update restaurant orders. Claude Code asks the user before every change. Node.js, MCP TypeScript SDK, Zod, 9 end-to-end tests.
-- **[RAG API](https://github.com/Jaykaravadra77/phase2-qdrant-rag):** answers questions from your own documents and shows its sources. TypeScript, Fastify, Qdrant, Gemini.
+- **[RAG API](https://github.com/Jaykaravadra77/rag-postgres-api):** answers questions from a business's documents, shows its sources, and says when it doesn't know. Node.js, Express, PostgreSQL with pgvector, Gemini, 23 tests.
 
 ### 🛠️ What I work with
 
